@@ -8,3 +8,7 @@ Diagnostic reports and Linux kernel/interface tuning scripts built to eliminate 
 - `telone-keepalive.sh` — Lightweight uplink keepalive script to prevent idle cellular radio dormancy drops.
 - `restore-defaults.sh` — Cleanly reverts sysctl and interface parameters back to stock Linux defaults.
 - `NETWORK_SPEED_DIAGNOSIS_AND_FIXES.md` — Full benchmark report with before/after telemetry.
+
+---
+
+*Built by **Mphathisi Ndlovu** (`Teqmaster` / `Mphatic`) under **M.P.A.S** · [mphathisi.com](https://mphathisi.com) · [iDevMight29K](https://idevmight29k.vercel.app) · [@theteqmaster-cyber](https://github.com/theteqmaster-cyber)*
